@@ -56,21 +56,21 @@
     // ZenTabs: Switch tabs
     { "keys": ["alt+e"], "command": "switch_tabs" },
 
-    // // Terminus: Toggle the default shell in panel
-    // { "keys": ["alt+`"], "command": "toggle_terminus_panel" },
-    // // Terminus:
-    // { "keys": ["shift+alt+`"], "command": "show_panel", "args": {"panel": "output.Terminus Build Results"},
-    //     "context": [
-    //         {"key": "terminus_view.exec_panel_exists", "operand": true},
-    //         {"key": "terminus_view.exec_panel_visible", "operand": false}
-    //     ]
-    // },
-    // { "keys": ["shift+alt+`"], "command": "show_panel", "args": {"panel": "output.exec"},
-    //     "context": [
-    //         {"key": "terminus_view.exec_panel_exists", "operand": true},
-    //         {"key": "terminus_view.exec_panel_visible", "operand": true}
-    //     ]
-    // },
+    // Terminus: Toggle the default shell in panel
+    { "keys": ["alt+`"], "command": "toggle_terminus_panel" },
+    // Terminus:
+    { "keys": ["shift+alt+`"], "command": "show_panel", "args": {"panel": "output.Terminus Build Results"},
+        "context": [
+            {"key": "terminus_view.exec_panel_exists", "operand": true},
+            {"key": "terminus_view.exec_panel_visible", "operand": false}
+        ]
+    },
+    { "keys": ["shift+alt+`"], "command": "show_panel", "args": {"panel": "output.Terminus"},
+        "context": [
+            {"key": "terminus_view.exec_panel_exists", "operand": true},
+            {"key": "terminus_view.exec_panel_visible", "operand": true}
+        ]
+    },
 
     // The default keybinding doesn't work on Windows
     { "keys": ["pause"], "command": "cancel_build" },
