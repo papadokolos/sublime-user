@@ -1,0 +1,54 @@
+{
+	"font_size": 13,
+	"font_face": "Fira Code",
+	"ignored_packages":
+	[
+		"LSP-copilot",
+		"Vintage",
+	],
+	"highlight_line": true,
+	"highlight_modified_tabs": true,
+	"rulers":
+	[
+		80
+	],
+	"shift_tab_unindent": true,
+	"spell_check": true,
+	"translate_tabs_to_spaces": true,
+	"added_words":
+	[
+		"noinspection",
+		"mingw",
+		"https",
+		"github",
+		"cpp",
+		"reddit",
+		"cmake",
+		"www",
+		"argc",
+		"argv",
+		"namespace",
+		"param",
+		"globals",
+	],
+	"ignored_words":
+	[
+		"rhs"
+	],
+	"font_options":
+	[
+		// "gdi"
+	],
+	"index_files": true,
+	"theme": "Adaptive.sublime-theme",
+	"update_check": false,
+
+	// BracketHighlighter: outdated, now overriding color scheme instead
+	// "match_brackets": false,
+	// "match_brackets_angle": false,
+	// "match_brackets_braces": false,
+	// "match_brackets_content": false,
+	// "match_brackets_square": false,
+	// "match_tags": false,
+
+}

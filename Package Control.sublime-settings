@@ -1,0 +1,28 @@
+{
+	"bootstrapped": true,
+	"installed_packages":
+	[
+		"A File Icon",
+		"AdvancedNewFile",
+		"Alignment",
+		"AutomaticPackageReloader",
+		"BracketHighlighter",
+		"Case Conversion",
+		"CMake",
+		"Debugger",
+		"DoxyDoxygen",
+		"LSP",
+		"LSP-clangd",
+		"LSP-copilot",
+		"MultiEditUtils",
+		"OverrideAudit",
+		"Package Control",
+		"PackageDev",
+		"Path Tools",
+		"PlainTasks",
+		"Terminus",
+	],
+	"in_process_packages":
+	[
+	],
+}

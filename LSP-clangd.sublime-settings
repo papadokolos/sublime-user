@@ -1,0 +1,8 @@
+{
+	"binary": "custom",
+	"initializationOptions": {
+		"custom_command": ["C:\\msys64\\clang64\\bin\\clangd.exe"],
+		"clangd.compile-commands-dir": "${project_path}/build",
+		// "clangd.log": "verbose",
+	}
+}

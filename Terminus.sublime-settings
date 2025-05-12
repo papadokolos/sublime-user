@@ -1,0 +1,32 @@
+{
+	"default_config":
+	{
+		"linux": null,
+		"osx": null,
+		"windows": "CLANG64"//"Git Bash"
+	},
+	"shell_configs":
+	[
+		{
+		  "name": "CLANG64",
+		  "cmd": [
+		  	"cmd.exe",
+		  	"/c",
+		    "C:\\msys64\\msys2_shell.cmd -defterm -here -no-start -clang64"
+		  ],
+		  "env": {},
+		  "enable": true,
+		  "platforms": ["windows"]
+		}
+	],
+	"theme": "dracula",
+	"view_settings":
+	{
+		"font_options":
+		[
+			"gdi"
+		],
+		"spell_check": false
+	},
+	"debug": false
+}

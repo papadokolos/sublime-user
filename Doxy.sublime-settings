@@ -1,0 +1,6 @@
+// Settings in here override those in "${packages}/DoxyDoxygen/Doxy.sublime-settings",
+// and are overridden in turn by syntax-specific settings.
+{
+    
+    "brief_mode": "remove"
+}

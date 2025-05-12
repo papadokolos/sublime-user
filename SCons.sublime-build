@@ -1,0 +1,23 @@
+{
+    "target": "terminus_exec",
+    "cancel": "terminus_cancel_build",
+    "shell_cmd": "scons",
+    "file_regex": "^(..[^:]*):([0-9]+):?([0-9]+)?:? (.*)$",
+    "working_dir": "$folder",
+    "selector": "source.c++",
+    "variants":
+    [
+        {
+            "name": "Clear",
+            "shell_cmd": "scons -c"
+        },
+        {
+            "name": "Build & Run",
+            "shell_cmd": "scons && echo --- && program.exe && echo ==="
+        },
+        {
+            "name": "Run",
+            "shell_cmd": "program.exe"
+        }
+    ]
+}
