@@ -71,4 +71,12 @@
 
     // The default keybinding doesn't work on Windows
     { "keys": ["pause"], "command": "cancel_build" },
+
+    // MultiEditUtils: Avoid collision with showing build output panel
+    { "keys": ["shift+escape"], "command": "jump_to_last_region",
+        "context": [
+            { "key": "num_selections", "operator": "not_equal", "operand": 1 },
+        ]
+    }
+
 ]
