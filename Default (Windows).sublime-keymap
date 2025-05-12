@@ -49,9 +49,6 @@
     { "keys": ["ctrl+alt+f"], "command": "slurp_find_string" },
     { "keys": ["ctrl+shift+alt+f"], "command": "slurp_replace_string" },
 
-    // // Add cursors down and up
-    // { "keys": ["alt+shift+up"], "command": "select_lines", "args": {"forward": false} },
-    // { "keys": ["alt+shift+down"], "command": "select_lines", "args": {"forward": true} },
 
     // ZenTabs: Switch tabs
     { "keys": ["alt+e"], "command": "switch_tabs" },
