@@ -3,7 +3,6 @@
 	"font_face": "Fira Code",
 	"ignored_packages":
 	[
-		"LSP-copilot",
 		"Vintage",
 	],
 	"highlight_line": true,

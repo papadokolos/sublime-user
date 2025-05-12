@@ -49,6 +49,16 @@
     { "keys": ["ctrl+alt+f"], "command": "slurp_find_string" },
     { "keys": ["ctrl+shift+alt+f"], "command": "slurp_replace_string" },
 
+    // LSP: Copilot trigger completion
+    {
+        "keys": [ "ctrl+shift+space" ],
+        "command": "copilot_ask_completions",
+        "context": [
+            {
+                "key": "copilot.is_authorized",
+            }
+        ]
+    },
 
     // ZenTabs: Switch tabs
     { "keys": ["alt+e"], "command": "switch_tabs" },
