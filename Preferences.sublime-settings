@@ -29,6 +29,7 @@
 		"namespace",
 		"param",
 		"globals",
+		"ctrl",
 	],
 	"ignored_words":
 	[
