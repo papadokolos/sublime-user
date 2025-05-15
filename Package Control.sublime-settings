@@ -1,5 +1,9 @@
 {
 	"bootstrapped": true,
+	"ignore_vcs_packages":
+	[
+		"EasyClangComplete"
+	],
 	"installed_packages":
 	[
 		"A File Icon",
@@ -11,6 +15,7 @@
 		"CMake",
 		"Debugger",
 		"DoxyDoxygen",
+		"EasyClangComplete",
 		"LSP",
 		"LSP-clangd",
 		"LSP-copilot",
