@@ -15,7 +15,6 @@
 		"CMake",
 		"Debugger",
 		"DoxyDoxygen",
-		"EasyClangComplete",
 		"LSP",
 		"LSP-clangd",
 		"LSP-copilot",
