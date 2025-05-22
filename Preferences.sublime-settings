@@ -30,9 +30,11 @@
 		"param",
 		"globals",
 		"ctrl",
+		"sqrt",
 	],
 	"ignored_words":
 	[
+		"learncpp",
 		"rhs"
 	],
 	"font_options":
