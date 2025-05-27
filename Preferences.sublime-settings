@@ -31,11 +31,13 @@
 		"globals",
 		"ctrl",
 		"sqrt",
+		"formatter",
 	],
 	"ignored_words":
 	[
+		"cout",
 		"learncpp",
-		"rhs"
+		"rhs",
 	],
 	"font_options":
 	[
