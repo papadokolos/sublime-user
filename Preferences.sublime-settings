@@ -33,6 +33,7 @@
 		"ctrl",
 		"sqrt",
 		"formatter",
+		"env",
 	],
 	"ignored_words":
 	[
