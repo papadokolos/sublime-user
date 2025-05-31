@@ -1,6 +1,7 @@
 {
 	"font_size": 16,
 	"font_face": "Fira Code",
+	"default_line_ending": "unix",
 	"ignored_packages":
 	[
 		"Vintage",
@@ -32,6 +33,7 @@
 		"ctrl",
 		"sqrt",
 		"formatter",
+		"env",
 	],
 	"ignored_words":
 	[

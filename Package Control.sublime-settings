@@ -2,7 +2,7 @@
 	"bootstrapped": true,
 	"ignore_vcs_packages":
 	[
-		"EasyClangComplete"
+		"EasyClangComplete",
 	],
 	"installed_packages":
 	[
