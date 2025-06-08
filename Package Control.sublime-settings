@@ -19,6 +19,7 @@
 		"LSP-clangd",
 		"LSP-copilot",
 		"MultiEditUtils",
+		"NavigateParameters",
 		"OverrideAudit",
 		"Package Control",
 		"PackageDev",
@@ -28,5 +29,9 @@
 	],
 	"in_process_packages":
 	[
+	],
+	"repositories":
+	[
+		"https://github.com/papadokolos/NavigateParameters.git"
 	],
 }
