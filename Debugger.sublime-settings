@@ -1,6 +1,3 @@
 {
-    // "external_terminal": "terminus",
-    // "development": true,
-    // "lldb_library": "C:\\msys64\\clang64\\bin\\liblldb.dll",
-    // "font_size": 10
+    "open_at_startup": false
 }
