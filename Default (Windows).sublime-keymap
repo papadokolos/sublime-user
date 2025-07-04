@@ -39,12 +39,12 @@
     // Quickly switch between projects
     { "keys": ["ctrl+alt+p"], "command": "prompt_select_workspace" },
 
-    // // LSP: Go To Definition
-    // {"keys": ["ctrl+e"], "command": "lsp_symbol_definition", "context": [{"key": "setting.lsp_active"}]},
-    // // LSP: Find Symbol References
-    // { "keys": ["ctrl+shift+e"], "command": "lsp_symbol_references", "context": [{"key": "setting.lsp_active"}]},
-    // // LSP: Symbol Hover
-    // {"keys": ["ctrl+alt+q"], "command": "lsp_hover", "context": [{"key": "setting.lsp_active"}]},
+    // LSP: Go To Definition
+    {"keys": ["ctrl+e"], "command": "lsp_symbol_definition", "context": [{"key": "setting.lsp_active"}]},
+    // LSP: Find Symbol References
+    { "keys": ["ctrl+shift+e"], "command": "lsp_symbol_references", "context": [{"key": "setting.lsp_active"}]},
+    // LSP: Symbol Hover
+    {"keys": ["ctrl+alt+q"], "command": "lsp_hover", "context": [{"key": "setting.lsp_active"}]},
     // [Restore keybindings overriden by LSP above] Copies the current selection or word into the “find” field of the find panel.
     { "keys": ["ctrl+alt+f"], "command": "slurp_find_string" },
     { "keys": ["ctrl+shift+alt+f"], "command": "slurp_replace_string" },
