@@ -37,6 +37,8 @@
 		"enum",
 		"Preallocate",
 		"deallocations",
+		"const",
+		"initializer",
 	],
 	"ignored_words":
 	[
