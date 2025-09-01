@@ -57,7 +57,6 @@
 	"index_files": true,
 	"theme": "Adaptive.sublime-theme",
 	"update_check": false,
-	"hardware_acceleration": "opengl",
 	"trim_trailing_white_space_on_save": "all",
 	"ensure_newline_at_eof_on_save": true,
 
