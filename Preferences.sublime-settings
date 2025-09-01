@@ -39,6 +39,10 @@
 		"deallocations",
 		"const",
 		"initializer",
+		"multithreading",
+		"copyable",
+		"hashable",
+		"atomicity",
 	],
 	"ignored_words":
 	[
