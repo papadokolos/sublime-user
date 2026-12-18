@@ -13,7 +13,6 @@
 		"DoxyDoxygen",
 		"LSP",
 		"LSP-clangd",
-		"LSP-copilot",
 		"MultiEditUtils",
 		"NavigateParameters",
 		"OverrideAudit",
