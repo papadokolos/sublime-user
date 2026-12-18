@@ -1,0 +1,92 @@
+[
+    { "keys": ["ctrl+shift+o"], "command": "prompt_open_folder" },
+
+    // Switch between character navigation and word navigation
+    { "keys": ["left"], "command": "move", "args": {"by": "words", "forward": false} },
+    { "keys": ["right"], "command": "move", "args": {"by": "word_ends", "forward": true} },
+    { "keys": ["shift+left"], "command": "move", "args": {"by": "words", "forward": false, "extend": true} },
+    { "keys": ["shift+right"], "command": "move", "args": {"by": "word_ends", "forward": true, "extend": true} },
+
+    { "keys": ["ctrl+left"], "command": "move", "args": {"by": "characters", "forward": false} },
+    { "keys": ["ctrl+right"], "command": "move", "args": {"by": "characters", "forward": true} },
+    { "keys": ["ctrl+shift+left"], "command": "move", "args": {"by": "characters", "forward": false, "extend": true} },
+    { "keys": ["ctrl+shift+right"], "command": "move", "args": {"by": "characters", "forward": true, "extend": true} },
+
+    // Terminus: switch between character navigation and word navigation
+    { "keys": ["left"], "command": "terminus_keypress", "args": {"key": "left", "ctrl": true}, "context": [{"key": "terminus_view"}] },
+    { "keys": ["right"], "command": "terminus_keypress", "args": {"key": "right", "ctrl": true}, "context": [{"key": "terminus_view"}] },
+    { "keys": ["ctrl+left"], "command": "terminus_keypress", "args": {"key": "left"}, "context": [{"key": "terminus_view"}] },
+    { "keys": ["ctrl+right"], "command": "terminus_keypress", "args": {"key": "right"}, "context": [{"key": "terminus_view"}] },
+
+    // Enlarge line scrolling to more lines
+    { "keys": ["ctrl+up"], "command": "scroll_lines", "args": {"amount": 5.0 } },
+    { "keys": ["ctrl+down"], "command": "scroll_lines", "args": {"amount": -5.0 } },
+
+    // Select a line excluding line break character - TODO: Create a macro file
+    //{ "keys": ["ctrl+l"], "command": "run_macro_file", "args": {"file": "res://Packages/User/Select Line Without Line Break.sublime-macro"} },
+
+    // PlainTasks: Open todo file
+    // { "keys": ["alt+t"], "command": "open_file", "args": { "file": "C:\\Users\\t-steshe\\Documents\\Todos\\todo.todo", } },
+    // PlainTasks: Open archive todo file
+    // { "keys": ["shift+alt+t"], "command": "open_file", "args": { "file": "C:\\Users\\t-steshe\\Documents\\Todos\\todo_archive.todo", } },
+    // PlainTasks: Archive tasks to a new file
+    { "keys": ["ctrl+shift+a"], "command": "plain_tasks_archive_org","context": [{ "key": "selector", "operator": "equal", "operand": "text.todo" }] },
+    // PlainTasks: Stop blocking project wide goto-symbol
+    { "keys": ["ctrl+shift+r"], "command": "goto_symbol_in_project", "context": [{ "key": "selector", "operator": "equal", "operand": "text.todo" }] },
+    // PlainTasks: Open link everywhere
+    { "keys": ["ctrl+alt+l"], "command": "plain_tasks_open_url", "context": [{ "key": "selector", "operator": "equal", "operand": "text, comment" }] },
+
+    // Quickly switch between projects
+    { "keys": ["ctrl+alt+p"], "command": "prompt_select_workspace" },
+
+    // LSP: Go To Definition
+    {"keys": ["ctrl+e"], "command": "lsp_symbol_definition", "context": [{"key": "setting.lsp_active"}]},
+    // LSP: Find Symbol References
+    { "keys": ["ctrl+shift+e"], "command": "lsp_symbol_references", "context": [{"key": "setting.lsp_active"}]},
+    // LSP: Symbol Hover
+    {"keys": ["ctrl+alt+q"], "command": "lsp_hover", "context": [{"key": "setting.lsp_active"}]},
+    // [Restore keybindings overriden by LSP above] Copies the current selection or word into the “find” field of the find panel.
+    { "keys": ["ctrl+alt+f"], "command": "slurp_find_string" },
+    { "keys": ["ctrl+shift+alt+f"], "command": "slurp_replace_string" },
+
+    // LSP: Copilot trigger completion
+    {
+        "keys": [ "ctrl+shift+space" ],
+        "command": "copilot_ask_completions",
+        "context": [
+            {
+                "key": "copilot.is_authorized",
+            }
+        ]
+    },
+
+    // ZenTabs: Switch tabs
+    { "keys": ["alt+e"], "command": "switch_tabs" },
+
+    // Terminus: Toggle the default shell in panel
+    { "keys": ["alt+`"], "command": "toggle_terminus_panel" },
+    // Terminus:
+    { "keys": ["shift+alt+`"], "command": "show_panel", "args": {"panel": "output.Terminus Build Results"},
+        "context": [
+            {"key": "terminus_view.exec_panel_exists", "operand": true},
+            {"key": "terminus_view.exec_panel_visible", "operand": false}
+        ]
+    },
+    { "keys": ["shift+alt+`"], "command": "show_panel", "args": {"panel": "output.Terminus"},
+        "context": [
+            {"key": "terminus_view.exec_panel_exists", "operand": true},
+            {"key": "terminus_view.exec_panel_visible", "operand": true}
+        ]
+    },
+
+    // The default keybinding doesn't work on Windows
+    { "keys": ["pause"], "command": "cancel_build" },
+
+    // MultiEditUtils: Avoid collision with showing build output panel
+    { "keys": ["shift+escape"], "command": "jump_to_last_region",
+        "context": [
+            { "key": "num_selections", "operator": "not_equal", "operand": 1 },
+        ]
+    }
+
+]
